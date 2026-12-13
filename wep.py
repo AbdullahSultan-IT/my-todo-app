@@ -9,12 +9,10 @@ def add_todo():
     todos.append(todo)
     functions.write_todos(todos)
 
-st.title("يارب المطوع  يطلع الكلب ")
-st.subheader("قربت طلعته ان شاء الله")
-st.write("ادعوا <b>على المطوع<b/>  الكلب  ",
-         unsafe_allow_html=True)
+st.title("قائمة المهام")
+st.caption("أضف مهمة جديدة، ثم حدّدها عند الانتهاء لإزالتها من القائمة.")
 
-st.text_input(label="", placeholder="اضف دعوه تأجر عليها...", on_change=add_todo, key='new_todo')
+st.text_input(label="مهمة جديدة", placeholder="اكتب المهمة واضغط Enter", on_change=add_todo, key='new_todo')
 
 
 for index, todo in enumerate(todos):
